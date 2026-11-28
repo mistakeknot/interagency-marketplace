@@ -33,11 +33,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mistakeknot/Clavain.git",
-        "ref": "v0.6.338",
-        "sha": "04c157e19678989eef246f334a7f32eb20e3fb8d"
+        "ref": "v0.6.339",
+        "sha": "9fe9e1bc3e0473270c30b93db16e0c690bcf2e6b"
       },
       "strict": true,
-      "version": "0.6.338"
+      "version": "0.6.339"
     },
     {
       "description": "CUJ design system: discover → teardown → provoke → capture → derive → consume; evidence-first schema; agent-consumable specs for coding agents to build from with minimal drift.",
