@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "description": "Self-improving agent rig: codifies product and engineering discipline into composable workflows from brainstorm to ship. Compounds knowledge, generates domain agents, monitors its own docs, and surfaces conservative update drift. Orchestrates Claude, Codex, and Oracle through 4 agents, 61 commands, 18 skills, 0 MCP servers. Factory substrate: CXDB turn DAG, scenario bank with satisfaction scoring, evidence pipeline, agent capability policies. Companions: interspect, interphase, interline, interflux, interpath, interwatch, intercraft, interdev, interpeer, intertest.",
+      "description": "Self-improving agent rig: codifies product and engineering discipline into composable workflows from brainstorm to ship. Compounds knowledge, generates domain agents, monitors its own docs, and surfaces conservative update drift. Orchestrates Claude, Codex, and Oracle through 4 agents, 61 commands, 22 skills, 0 MCP servers. Factory substrate: CXDB turn DAG, scenario bank with satisfaction scoring, evidence pipeline, agent capability policies. Companions: interspect, interphase, interline, interflux, interpath, interwatch, intercraft, interdev, interpeer, intertest.",
       "keywords": [
         "multi-agent",
         "self-improving",
@@ -28,11 +28,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mistakeknot/Clavain.git",
-        "ref": "v0.6.344",
-        "sha": "216090cd9d7999709ee8239e1f6b2aca3f291ab7"
+        "ref": "v0.6.345",
+        "sha": "80afe93ce7f445b8705b7404d819c63cfd48bc45"
       },
       "strict": true,
-      "version": "0.6.344"
+      "version": "0.6.345"
     },
     {
       "description": "CUJ design system: discover → teardown → provoke → capture → derive → consume; evidence-first schema; agent-consumable specs for coding agents to build from with minimal drift.",
