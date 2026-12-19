@@ -292,7 +292,7 @@
         "url": "https://github.com/mistakeknot/interhelm.git"
       },
       "strict": true,
-      "version": "0.2.5"
+      "version": "0.2.6"
     },
     {
       "description": "Ambient discovery and research engine — scans arXiv, HN, GitHub, Anthropic docs, Exa for new capabilities. MCP server with embedding-based recommendation engine, confidence-tiered output pipeline, and learned interest profiles.",
