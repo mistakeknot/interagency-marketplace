@@ -482,7 +482,7 @@
         "url": "https://github.com/mistakeknot/intermap.git"
       },
       "strict": true,
-      "version": "0.1.7"
+      "version": "0.1.8"
     },
     {
       "description": "Memory synthesis — graduates stable auto-memory facts to AGENTS.md/CLAUDE.md with stability detection, deduplication, interactive approval, and atomic pruning.",
