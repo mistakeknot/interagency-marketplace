@@ -1013,7 +1013,7 @@
         "url": "https://github.com/mistakeknot/tldr-swinton.git"
       },
       "strict": true,
-      "version": "0.8.4"
+      "version": "0.8.5"
     },
     {
       "description": "Tool usage analytics for Claude Code and Codex CLI. Tracks tool patterns via hooks, detects inefficiencies, and offers opt-in community comparison with anonymized data.",
