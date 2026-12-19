@@ -852,7 +852,7 @@
         "url": "https://github.com/mistakeknot/interstat.git"
       },
       "strict": true,
-      "version": "0.3.8"
+      "version": "0.3.9"
     },
     {
       "description": "Multi-agent synthesis engine — collects findings from parallel review/research agents, deduplicates, writes structured verdicts, produces compact summaries.",
