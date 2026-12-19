@@ -747,7 +747,7 @@
         "url": "https://github.com/mistakeknot/intersearch.git"
       },
       "strict": true,
-      "version": "0.2.3"
+      "version": "0.2.4"
     },
     {
       "description": "Culture ship names as Claude Code spinner verbs. 237 curated names -- 56 canonical Banks originals marked with *asterisks*, 181 generated Banksian originals. Toggle canonical/generated sets via config. Includes v6 generator prompt for creating more.",
