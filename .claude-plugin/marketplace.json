@@ -501,7 +501,7 @@
         "url": "https://github.com/mistakeknot/intermem.git"
       },
       "strict": true,
-      "version": "0.2.6"
+      "version": "0.2.7"
     },
     {
       "description": "Cross-repo matrix evaluation harness — run Skaffen against unfamiliar codebases, classify outcomes, track failure modes.",
