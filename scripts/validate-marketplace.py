@@ -56,6 +56,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from typing import Any
 
@@ -66,6 +67,8 @@ DEFAULT_MANIFEST = ".claude-plugin/marketplace.json"
 # the command line, so keep them boring.
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?$")
+VERSION_TAG_RE = re.compile(r"^v(\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?)$")
+FULL_SHA_RE = re.compile(r"^[0-9a-f]{40}$")
 GITHUB_URL_RE = re.compile(r"^https://github\.com/([^/]+)/([^/]+?)(?:\.git)?/?$")
 
 KNOWN_SOURCE_KINDS = {"url", "github", "git", "local"}
@@ -169,6 +172,25 @@ def check_structure(data: dict[str, Any], f: Findings) -> list[dict[str, Any]]:
                 elif not url.startswith("https://"):
                     f.error(f"{where}: source.url must be https, got {url!r}")
 
+            if "ref" in source:
+                ref = source.get("ref")
+                if not isinstance(ref, str) or not ref or ref.strip() != ref:
+                    f.error(f"{where}: source.ref must be a non-empty string without surrounding whitespace, got {ref!r}")
+                else:
+                    tag_match = VERSION_TAG_RE.match(ref)
+                    if tag_match and isinstance(version, str) and SEMVER_RE.match(version):
+                        if tag_match.group(1) != version:
+                            f.error(
+                                f"{where}: source.ref {ref!r} does not match version {version!r} (stale pin)"
+                            )
+
+            if "sha" in source:
+                sha = source.get("sha")
+                if not isinstance(sha, str) or not FULL_SHA_RE.match(sha):
+                    f.error(
+                        f"{where}: source.sha must be a 40-character lowercase hex SHA, got {sha!r}"
+                    )
+
         if "strict" in entry and not isinstance(entry["strict"], bool):
             f.error(f"{where}: 'strict' must be a boolean")
 
@@ -253,11 +275,38 @@ def check_sources(
             unresolved(name, _why(status, f"{owner}/{repo}"))
             continue
 
-        status, body = _api_get(
-            f"https://api.github.com/repos/{owner}/{repo}/contents/.claude-plugin/plugin.json", token
-        )
+        pinned_ref = source.get("ref") if isinstance(source.get("ref"), str) and source.get("ref") else None
+        pinned_sha = source.get("sha") if isinstance(source.get("sha"), str) and FULL_SHA_RE.match(source.get("sha")) else None
+
+        if pinned_ref and pinned_sha:
+            ref_q = urllib.parse.quote(pinned_ref, safe="")
+            c_status, c_body = _api_get(
+                f"https://api.github.com/repos/{owner}/{repo}/commits/{ref_q}", token
+            )
+            if c_status != 200:
+                unresolved(name, _why(c_status, f"{owner}/{repo} ref {pinned_ref}"))
+                continue
+            try:
+                resolved_sha = json.loads(c_body).get("sha")
+            except Exception as exc:  # noqa: BLE001
+                f.error(f"{name}: {owner}/{repo} commit lookup for {pinned_ref!r} is unreadable: {exc}")
+                unresolved_names.append(name)
+                continue
+            if resolved_sha != pinned_sha:
+                f.error(
+                    f"{name}: source.ref {pinned_ref!r} resolves to {resolved_sha!r}, "
+                    f"which does not match source.sha {pinned_sha!r}"
+                )
+
+        pin = pinned_sha or pinned_ref
+        contents_url = f"https://api.github.com/repos/{owner}/{repo}/contents/.claude-plugin/plugin.json"
+        if pin:
+            contents_url += f"?ref={urllib.parse.quote(pin, safe='')}"
+
+        status, body = _api_get(contents_url, token)
         if status != 200:
-            unresolved(name, _why(status, f"{owner}/{repo} .claude-plugin/plugin.json"))
+            what = f"{owner}/{repo} .claude-plugin/plugin.json" + (f" at {pin}" if pin else "")
+            unresolved(name, _why(status, what))
             continue
 
         try:
