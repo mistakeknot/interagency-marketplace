@@ -372,7 +372,7 @@
         "url": "https://github.com/mistakeknot/interlearn.git"
       },
       "strict": true,
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "description": "Deterministic Skeleton with LLM Islands — token-efficient document generation via template-then-fill, where scripts render predictable sections and LLM subagents fill semantic placeholders.",
