@@ -235,14 +235,16 @@
       "version": "0.1.1"
     },
     {
-      "description": "Multi-agent review and research with scored triage, content slicing, and intermediate finding sharing. 17 agents (12 review + 5 research), 4 commands, 1 skill, 1 MCP server. Domain detection via intersense, knowledge via interknow.",
+      "description": "Multi-agent review and research with scored triage, domain detection, content slicing, finding sharing, knowledge injection, and lazy-loaded Pollard modules (agent-native-architecture, intertrace, dialectic, interpeer-engine, deep-research, intersynth). 26 agents, 11 commands, 8 skills, 3 MCP servers (interdeep [opt-in], exa, openrouter-dispatch).",
       "keywords": [
         "review",
+        "research",
         "multi-agent",
         "flux-drive",
         "triage",
         "code-review",
         "document-review",
+        "pollard",
         "interflux"
       ],
       "name": "interflux",
@@ -251,7 +253,7 @@
         "url": "https://github.com/mistakeknot/interflux.git"
       },
       "strict": true,
-      "version": "0.3.3"
+      "version": "0.4.0"
     },
     {
       "description": "Design patterns and visual quality for Claude Code — distinctive, production-grade interfaces.",
