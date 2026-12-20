@@ -800,7 +800,7 @@
         "url": "https://github.com/mistakeknot/interskill.git"
       },
       "strict": true,
-      "version": "0.1.6"
+      "version": "0.1.7"
     },
     {
       "description": "Slack integration for Claude Code — send messages, read channels, test integrations.",
