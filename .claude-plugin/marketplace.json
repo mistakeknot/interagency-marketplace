@@ -226,10 +226,29 @@
         "local-model",
         "serving"
       ],
+      "name": "alephforge",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mistakeknot/alephforge.git",
+        "sha": "74603702c48af35de4b2b17d691986cc1ae7fe12"
+      },
+      "strict": true,
+      "version": "0.1.1"
+    },
+    {
+      "description": "Legacy Interfer namespace for existing installations. For new installations choose Alephforge. Install only one variant.",
+      "keywords": [
+        "inference",
+        "mlx",
+        "apple-silicon",
+        "local-model",
+        "serving"
+      ],
       "name": "interfer",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interfer.git"
+        "url": "https://github.com/mistakeknot/alephforge.git",
+        "sha": "ea272fbd1c8a6fdec555a87530f0329877f289b5"
       },
       "strict": true,
       "version": "0.1.1"
