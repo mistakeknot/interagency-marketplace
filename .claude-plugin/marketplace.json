@@ -268,8 +268,7 @@
       "name": "pollard",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interflux.git",
-        "sha": "a1bb746b207fb1337f84dc04f9d00dfd82885c22"
+        "url": "https://github.com/mistakeknot/interflux.git"
       },
       "strict": true,
       "version": "0.5.0"
@@ -377,8 +376,7 @@
       "name": "interlab",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interlab.git",
-        "sha": "956cb9622f99b2788aba63d7fd862b245b213ea7"
+        "url": "https://github.com/mistakeknot/interlab.git"
       },
       "strict": true,
       "version": "0.4.14"
@@ -621,8 +619,7 @@
       "name": "interpath",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interpath.git",
-        "sha": "85525034b4740ad44341dc5bfc044ca16520e46f"
+        "url": "https://github.com/mistakeknot/interpath.git"
       },
       "strict": true,
       "version": "0.3.7"
@@ -852,8 +849,7 @@
       "name": "interspect",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interspect.git",
-        "sha": "1f3a0d5ed82716238face5fb8018d457b56b22d8"
+        "url": "https://github.com/mistakeknot/interspect.git"
       },
       "strict": true,
       "version": "0.1.31"
@@ -871,8 +867,7 @@
       "name": "interstat",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interstat.git",
-        "sha": "10141fbb0c07cc8b2d05eb81b352c6024ce8bbe1"
+        "url": "https://github.com/mistakeknot/interstat.git"
       },
       "strict": true,
       "version": "0.3.10"
@@ -938,8 +933,7 @@
       "name": "intertrack",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/intertrack.git",
-        "sha": "bffd2ff9d43e9fc1091b4a13fd5279b7082637c9"
+        "url": "https://github.com/mistakeknot/intertrack.git"
       },
       "strict": true,
       "version": "0.1.7"
@@ -1012,8 +1006,7 @@
       "name": "interwatch",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interwatch.git",
-        "sha": "bd0682cb714745c39ea54702511878212d1532f1"
+        "url": "https://github.com/mistakeknot/interwatch.git"
       },
       "strict": true,
       "version": "0.6.5"
