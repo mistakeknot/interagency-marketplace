@@ -40,17 +40,17 @@ Analyze your writing style and get Claude to sound like you with a measured feed
 /plugin install intervox
 ```
 
-### interflux
+### pollard
 
-Multi-agent review and research engine: scored triage picks the right domain agents, content slicing keeps each agent focused, and knowledge injection gives them project context. Ships 26 agents (12 core review, 5 research, 1 melange worker, and 8 lazy-loaded Pollard module specialists), 11 commands, 8 skills, and 3 MCP servers (`interdeep` opt-in, `exa`, `openrouter-dispatch`), consolidating `agent-native-architecture`, `intertrace`, `dialectic`, `interpeer-engine`, `deep-research`, and `intersynth` on demand.
+Formerly `interflux`. Multi-agent review and research engine: scored triage picks the right domain agents, content slicing keeps each agent focused, and knowledge injection gives them project context. Ships 26 agents (12 core review, 5 research, 1 melange worker, and 8 lazy-loaded Pollard module specialists), 11 commands, 8 skills, and 3 MCP servers (`interdeep` opt-in, `exa`, `openrouter-dispatch`), consolidating `agent-native-architecture`, `intertrace`, `dialectic`, `interpeer-engine`, `deep-research`, and `intersynth` on demand.
 
 ```bash
-/plugin install interflux
+/plugin install pollard
 ```
 
 ### intersynth
 
-The synthesis layer for multi-agent workflows. When interflux (or any parallel agent pattern) produces findings from multiple agents, intersynth collects them, deduplicates across agents, writes structured verdicts, and produces a compact summary. The glue that turns parallel agent output into something coherent.
+The synthesis layer for multi-agent workflows. When pollard (or any parallel agent pattern) produces findings from multiple agents, intersynth collects them, deduplicates across agents, writes structured verdicts, and produces a compact summary. The glue that turns parallel agent output into something coherent.
 
 ```bash
 /plugin install intersynth
@@ -226,7 +226,7 @@ Deterministic Skeleton with LLM Islands: a token-efficient document generation p
 
 ### intersearch
 
-Shared embedding and search infrastructure. Sentence-transformer embeddings and Exa web search, used by interject and interflux as a common dependency. Not something you'd install directly unless you're building on top of the search layer.
+Shared embedding and search infrastructure. Sentence-transformer embeddings and Exa web search, used by interject and pollard as a common dependency. Not something you'd install directly unless you're building on top of the search layer.
 
 ```bash
 /plugin install intersearch
