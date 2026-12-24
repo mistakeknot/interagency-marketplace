@@ -28,11 +28,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mistakeknot/Clavain.git",
-        "ref": "v0.6.349",
-        "sha": "e940e96307508f8daa16340468ec93e074e01935"
+        "sha": "402a3cd03f6ce7d9de794c584579c08645117945"
       },
       "strict": true,
-      "version": "0.6.349"
+      "version": "0.6.350"
     },
     {
       "description": "CUJ design system: discover → teardown → provoke → capture → derive → consume; evidence-first schema; agent-consumable specs for coding agents to build from with minimal drift.",
@@ -266,13 +265,14 @@
         "pollard",
         "interflux"
       ],
-      "name": "interflux",
+      "name": "pollard",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interflux.git"
+        "url": "https://github.com/mistakeknot/interflux.git",
+        "sha": "a1bb746b207fb1337f84dc04f9d00dfd82885c22"
       },
       "strict": true,
-      "version": "0.4.2"
+      "version": "0.5.0"
     },
     {
       "description": "Design patterns and visual quality for Claude Code — distinctive, production-grade interfaces.",
@@ -377,10 +377,11 @@
       "name": "interlab",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interlab.git"
+        "url": "https://github.com/mistakeknot/interlab.git",
+        "sha": "956cb9622f99b2788aba63d7fd862b245b213ea7"
       },
       "strict": true,
-      "version": "0.4.13"
+      "version": "0.4.14"
     },
     {
       "description": "",
@@ -620,10 +621,11 @@
       "name": "interpath",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interpath.git"
+        "url": "https://github.com/mistakeknot/interpath.git",
+        "sha": "85525034b4740ad44341dc5bfc044ca16520e46f"
       },
       "strict": true,
-      "version": "0.3.6"
+      "version": "0.3.7"
     },
     {
       "description": "Cross-AI peer review with 4 escalation modes — quick (Claude/Codex), deep (Oracle/GPT), council (multi-model consensus), mine (disagreement extraction into tests and specs).",
@@ -850,10 +852,11 @@
       "name": "interspect",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interspect.git"
+        "url": "https://github.com/mistakeknot/interspect.git",
+        "sha": "1f3a0d5ed82716238face5fb8018d457b56b22d8"
       },
       "strict": true,
-      "version": "0.1.30"
+      "version": "0.1.31"
     },
     {
       "description": "Token efficiency benchmarking for agent workflows — PostToolUse:Task hook captures real-time events to SQLite, SessionEnd hook backfills token data from JSONL, report shows percentiles and decision gate.",
@@ -868,10 +871,11 @@
       "name": "interstat",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interstat.git"
+        "url": "https://github.com/mistakeknot/interstat.git",
+        "sha": "10141fbb0c07cc8b2d05eb81b352c6024ce8bbe1"
       },
       "strict": true,
-      "version": "0.3.9"
+      "version": "0.3.10"
     },
     {
       "description": "Multi-agent synthesis engine — collects findings from parallel review/research agents, deduplicates, writes structured verdicts, produces compact summaries.",
@@ -934,10 +938,11 @@
       "name": "intertrack",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/intertrack.git"
+        "url": "https://github.com/mistakeknot/intertrack.git",
+        "sha": "bffd2ff9d43e9fc1091b4a13fd5279b7082637c9"
       },
       "strict": true,
-      "version": "0.1.6"
+      "version": "0.1.7"
     },
     {
       "description": "Project hierarchy management — filesystem discovery, parent-child relationships, tagging, and layout orchestration. Extracted from interkasten.",
@@ -1007,10 +1012,11 @@
       "name": "interwatch",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interwatch.git"
+        "url": "https://github.com/mistakeknot/interwatch.git",
+        "sha": "bd0682cb714745c39ea54702511878212d1532f1"
       },
       "strict": true,
-      "version": "0.6.4"
+      "version": "0.6.5"
     },
     {
       "description": "Token-efficient code reconnaissance for LLMs. Autonomous skills save 48-85% tokens via diff-context, semantic search, structural patterns, and symbol analysis. Includes MCP server for direct tool integration.",
@@ -1086,5 +1092,8 @@
       "strict": true,
       "version": "0.5.0"
     }
-  ]
+  ],
+  "renames": {
+    "interflux": "pollard"
+  }
 }
