@@ -837,7 +837,7 @@
       "version": "0.1.2"
     },
     {
-      "description": "Agent performance profiler and routing optimizer. Collects evidence about flux-drive agent accuracy, proposes routing overrides for underperforming agents, and monitors canary periods. Companion plugin for Clavain.",
+      "description": "Evidence store and manual reviewer exclusions for flux-drive reviewers. Records corrections made by hand and evidence other tools write, reports what is stored, and applies exclusions made by hand. Automatic collection, automatic reviewer picking and skill calibration are frozen; stored data stays readable. Companion plugin for Clavain.",
       "keywords": [
         "profiler",
         "agent-routing",
@@ -852,7 +852,7 @@
         "url": "https://github.com/mistakeknot/interspect.git"
       },
       "strict": true,
-      "version": "0.1.31"
+      "version": "0.1.32"
     },
     {
       "description": "Token efficiency benchmarking for agent workflows — PostToolUse:Task hook captures real-time events to SQLite, SessionEnd hook backfills token data from JSONL, report shows percentiles and decision gate.",
