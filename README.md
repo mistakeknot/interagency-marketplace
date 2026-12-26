@@ -42,7 +42,7 @@ Analyze your writing style and get Claude to sound like you with a measured feed
 
 ### pollard
 
-Formerly `interflux`. Multi-agent review and research engine: scored triage picks the right domain agents, content slicing keeps each agent focused, and knowledge injection gives them project context. Ships 26 agents (12 core review, 5 research, 1 melange worker, and 8 lazy-loaded Pollard module specialists), 11 commands, 8 skills, and 3 MCP servers (`interdeep` opt-in, `exa`, `openrouter-dispatch`), consolidating `agent-native-architecture`, `intertrace`, `dialectic`, `interpeer-engine`, `deep-research`, and `intersynth` on demand.
+Formerly `interflux`. Multi-agent review and research engine: scored triage picks the right domain agents, content slicing keeps each agent focused, and knowledge injection gives them project context. Ships 26 agents (12 core review, 5 research, 1 melange worker, and 8 lazy-loaded Pollard module specialists), 11 commands, 8 skills, and 2 MCP servers (`interdeep` opt-in, `exa`), consolidating `agent-native-architecture`, `intertrace`, `dialectic`, `interpeer-engine`, `deep-research`, and `intersynth` on demand.
 
 ```bash
 /plugin install pollard
