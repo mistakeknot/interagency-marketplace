@@ -253,7 +253,7 @@
       "version": "0.1.1"
     },
     {
-      "description": "Multi-agent review and research with scored triage, domain detection, content slicing, finding sharing, knowledge injection, brief-first Pollard workflow, and lazy-loaded Pollard modules (agent-native-architecture, intertrace, dialectic, interpeer-engine, deep-research, intersynth). 26 agents, 12 commands, 15 skills (6 canonical aleph-* + pollard-brief + 8 legacy compatibility skills), 3 MCP servers (interdeep [opt-in], exa, openrouter-dispatch).",
+      "description": "Multi-agent review and research with scored triage, domain detection, content slicing, finding sharing, knowledge injection, brief-first Pollard workflow, and lazy-loaded Pollard modules (agent-native-architecture, intertrace, dialectic, interpeer-engine, deep-research, intersynth). 26 agents, 12 commands, 15 skills (6 canonical aleph-* + pollard-brief + 8 legacy compatibility skills), 2 MCP servers (interdeep [opt-in], exa).",
       "keywords": [
         "review",
         "research",
@@ -268,10 +268,11 @@
       "name": "pollard",
       "source": {
         "source": "url",
-        "url": "https://github.com/mistakeknot/interflux.git"
+        "url": "https://github.com/mistakeknot/interflux.git",
+        "sha": "e05ab9ebd93f7ddc0b017f997d06b63477dc74f1"
       },
       "strict": true,
-      "version": "0.5.0"
+      "version": "0.6.0"
     },
     {
       "description": "Design patterns and visual quality for Claude Code — distinctive, production-grade interfaces.",
