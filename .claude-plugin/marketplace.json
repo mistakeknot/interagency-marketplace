@@ -269,10 +269,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mistakeknot/interflux.git",
-        "sha": "edcd57f38dd2e16a4da3ea401df945586d4c0285"
+        "sha": "fc65c4b55891a7fca9d348a47a80fb2182695cfc"
       },
       "strict": true,
-      "version": "0.7.0"
+      "version": "0.7.1"
     },
     {
       "description": "Design patterns and visual quality for Claude Code — distinctive, production-grade interfaces.",
