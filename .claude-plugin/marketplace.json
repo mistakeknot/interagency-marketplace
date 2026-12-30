@@ -28,7 +28,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mistakeknot/Clavain.git",
-        "sha": "1390c7b91c8f71d86ad18b1ef7e80a4bc4253b79"
+        "sha": "85aa4d76ec057844000aa857734a97f478f34bb1"
       },
       "strict": true,
       "version": "0.6.354"
