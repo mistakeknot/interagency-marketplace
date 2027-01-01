@@ -136,14 +136,6 @@ Ambient discovery and research engine. Scans arXiv, Hacker News, GitHub, Anthrop
 /plugin install interject
 ```
 
-### interkasten
-
-Bidirectional Notion sync for Claude Code. Three-way merge conflict resolution, beads issue tracking integration, and 21 MCP tools for project lifecycle management. The bridge between your Notion workspace and your codebase: changes flow both directions.
-
-```bash
-/plugin install interkasten
-```
-
 ### intercheck
 
 Code quality guards and session health monitoring. Tracks context pressure with time-decay scoring, validates syntax for 8 languages, and auto-formats via ruff/shfmt/gofmt/jq/prettier. Catches the kind of problems that compound when you're deep in a long coding session.

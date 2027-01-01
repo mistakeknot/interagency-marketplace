@@ -269,10 +269,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mistakeknot/interflux.git",
-        "sha": "fc65c4b55891a7fca9d348a47a80fb2182695cfc"
+        "sha": "6d0dbfc29dd647802e7923a41297137e73be0b58"
       },
       "strict": true,
-      "version": "0.7.1"
+      "version": "0.7.2"
     },
     {
       "description": "Design patterns and visual quality for Claude Code — distinctive, production-grade interfaces.",
@@ -334,26 +334,6 @@
       "version": "0.1.15"
     },
     {
-      "description": "Bidirectional Notion sync for Claude Code. Three-way merge conflict resolution, beads issue tracking, and 21 MCP tools for project lifecycle and sync control.",
-      "keywords": [
-        "notion",
-        "sync",
-        "documentation",
-        "mcp",
-        "pagent",
-        "workflows",
-        "projects",
-        "bidirectional"
-      ],
-      "name": "interkasten",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/mistakeknot/interkasten.git"
-      },
-      "strict": true,
-      "version": "0.4.28"
-    },
-    {
       "description": "Knowledge compounding — durable pattern repository with provenance tracking, temporal decay, and semantic retrieval via qmd MCP server.",
       "keywords": [
         "knowledge",
@@ -380,7 +360,7 @@
         "url": "https://github.com/mistakeknot/interlab.git"
       },
       "strict": true,
-      "version": "0.4.14"
+      "version": "0.4.15"
     },
     {
       "description": "",
@@ -1053,7 +1033,7 @@
         "url": "https://github.com/mistakeknot/tool-time.git"
       },
       "strict": true,
-      "version": "0.4.5"
+      "version": "0.4.6"
     },
     {
       "description": "TUI automation and visual testing - Playwright for terminal applications. Spawn, interact with, and screenshot TUI apps via MCP.",
